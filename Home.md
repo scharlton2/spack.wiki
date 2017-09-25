@@ -16,7 +16,13 @@ Install environment-modules
 
 Install spack requirements
 
-    $ sudo yum install gcc git
+    $ sudo yum install gcc gcc-c++ gcc-gfortran git
 
+Install spack
 
+    $ git clone https://github.com/llnl/spack.git
+
+Load spack environment
+
+    $ . spack/share/spack/setup-env.sh  # for bash shell
 
