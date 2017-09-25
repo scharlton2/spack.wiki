@@ -26,3 +26,18 @@ Load spack environment
 
     $ . spack/share/spack/setup-env.sh  # for bash shell
 
+Install qt 5.5.1
+
+    $ spack install qt @5.5.1 +opengl +webkit |& tee qt@5.5.1.log
+
+
+mkdir ~/.spack/manual_mirror
+emacs ~/.spack/mirrors.yaml
+mv mesa-17.1.5.tar.xz ~/.spack/manual_mirror/mesa/.
+[charlton@carbon ~]$ cat ~/.spack/mirrors.yaml
+mirrors:
+  manual: file:///home/charlton/.spack/manual_mirror
+  >> 281   xcb.cpp:38:27: error: xcb/xcb_icccm.h: No such file or directory
+  >> 282   xcb.cpp:42:27: error: xcb/xcb_image.h: No such file or directory
+  >> 283   xcb.cpp:43:29: error: xcb/xcb_keysyms.h: No such file or directory
+ 
