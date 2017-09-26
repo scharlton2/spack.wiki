@@ -37,7 +37,10 @@ install by hand? https://github.com/google/leveldb
 
 sudo yum install libXcomposite-devel
 
+sudo yum install libXrender-devel
 
+sudo yum install libxslt-devel
+    depends libgcrypt-devel libgpg-error-devel
 
 Install qt 5.5.1
 
