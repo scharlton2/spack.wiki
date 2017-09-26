@@ -31,6 +31,8 @@ Install qt 5.5.1
     $ spack install qt @5.5.1 +opengl +webkit |& tee qt@5.5.1.log
 
 
+sudo can be replaced by 'su - -c "command args"'
+
 mkdir ~/.spack/manual_mirror
 emacs ~/.spack/mirrors.yaml
 mv mesa-17.1.5.tar.xz ~/.spack/manual_mirror/mesa/.
