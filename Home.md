@@ -42,6 +42,8 @@ sudo yum install libXrender-devel
 sudo yum install libxslt-devel
     depends libgcrypt-devel libgpg-error-devel
 
+su - -c "yum install flex bison gperf ruby"
+
 Install qt 5.5.1
 
     $ spack install qt @5.5.1 +opengl +webkit |& tee qt@5.5.1.log
