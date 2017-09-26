@@ -26,6 +26,19 @@ Load spack environment
 
     $ . spack/share/spack/setup-env.sh  # for bash shell
 
+# Prereqs (webkit)
+
+sudo yum install fontconfig-devel
+   depends freetype-devel zlib-devel
+
+sudo yum install libicu-devel
+
+install by hand? https://github.com/google/leveldb
+
+sudo yum install libXcomposite-devel
+
+
+
 Install qt 5.5.1
 
     $ spack install qt @5.5.1 +opengl +webkit |& tee qt@5.5.1.log
@@ -43,3 +56,5 @@ mirrors:
   >> 282   xcb.cpp:42:27: error: xcb/xcb_image.h: No such file or directory
   >> 283   xcb.cpp:43:29: error: xcb/xcb_keysyms.h: No such file or directory
  
+helpful commands:
+$ repoquery -q -l --plugins libicu-devel # list files installed by yum install libicu-devel
