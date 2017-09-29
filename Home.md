@@ -34,11 +34,10 @@ Build gcc 5.3.0
     $ module load gcc-5.3.0-gcc-4.4.7-dk7ibyn
     $ spack compiler add
 
-# Prereqs (Qt with webkit)
+Prereqs (Qt with webkit)
 
     $ sudo yum install mesa-libGL-devel fontconfig-devel libicu-devel libXcomposite-devel libxml2-devel 
     $ sudo yum install libXrender-devel libxslt-devel flex bison gperf ruby
-
     $ sudo yum install xcb-util-image-devel xcb-util-keysyms-devel xcb-util-wm-devel
 
 Install qt 5.5.1
