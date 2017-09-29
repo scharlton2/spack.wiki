@@ -26,27 +26,24 @@ Load spack environment
 
     $ . spack/share/spack/setup-env.sh  # for bash shell
 
-# Prereqs (webkit)
+Build gcc 5.3.0
 
-sudo yum install fontconfig-devel
-   depends freetype-devel zlib-devel
+    $ spack compiler add                       # TODO
+    $ spack install gcc @5.3.0
+    $ . spack/share/spack/setup-env.sh         # reload spack env
+    $ module load gcc-5.3.0-gcc-4.4.7-dk7ibyn
+    $ spack compiler add
 
-sudo yum install libicu-devel
+# Prereqs (Qt with webkit)
 
-install by hand? https://github.com/google/leveldb
+    $ sudo yum install mesa-libGL-devel fontconfig-devel libicu-devel libXcomposite-devel libxml2-devel 
+    $ sudo yum install libXrender-devel libxslt-devel flex bison gperf ruby
 
-sudo yum install libXcomposite-devel
-
-sudo yum install libXrender-devel
-
-sudo yum install libxslt-devel
-    depends libgcrypt-devel libgpg-error-devel
-
-su - -c "yum install flex bison gperf ruby"
+    $ sudo yum install xcb-util-image-devel xcb-util-keysyms-devel xcb-util-wm-devel
 
 Install qt 5.5.1
 
-    $ spack install qt @5.5.1 +opengl +webkit |& tee qt@5.5.1.log
+    $ spack install qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt@5.5.1%gcc@5.3.0+opengl+webkit.log
 
 
 sudo can be replaced by 'su - -c "command args"'
