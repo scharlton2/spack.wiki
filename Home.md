@@ -40,6 +40,17 @@ Prereqs (Qt with webkit)
     $ sudo yum install libXrender-devel libxslt-devel flex bison gperf ruby
     $ sudo yum install xcb-util-image-devel xcb-util-keysyms-devel xcb-util-wm-devel
 
+Build qt 5.5.1 (by hand)
+
+    $ module load gcc-5.3.0-gcc-4.4.7-dk7ibyn
+    $ cd qt-everywhere-opensource-src-5.5.1
+    $ ./configure -prefix /opt/qt5 -confirm-license -opensource -nomake examples
+    $ gmake -j 20 |& tee gmake.out
+    
+    # check if anything's missing
+    $ egrep -i missing gmake.out
+    $ sudo gmake install |& tee gmake-install.out
+
 Install qt 5.5.1
 
     $ spack install qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt@5.5.1%gcc@5.3.0+opengl+webkit.log
