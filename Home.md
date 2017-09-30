@@ -59,4 +59,5 @@ mirrors:
  
 helpful commands:
 
-    $ repoquery -q -l --plugins libicu-devel # list files installed by yum install libicu-devel
+    # list files installed by 'yum install libicu-devel'
+    $ repoquery -q -l --plugins libicu-devel 
