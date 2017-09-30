@@ -58,4 +58,5 @@ mirrors:
   >> 283   xcb.cpp:43:29: error: xcb/xcb_keysyms.h: No such file or directory
  
 helpful commands:
-$ repoquery -q -l --plugins libicu-devel # list files installed by yum install libicu-devel
+
+    $ repoquery -q -l --plugins libicu-devel # list files installed by yum install libicu-devel
