@@ -53,7 +53,9 @@ Build qt 5.5.1 (by hand)
 
 Install qt 5.5.1
 
-    $ spack install qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt@5.5.1%gcc@5.3.0+opengl+webkit.log
+    $ spack install --only dependencies qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt-deps@5.5.1%gcc@5.3.0+opengl+webkit.log
+
+    $ spack install --keep-stage qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt@5.5.1%gcc@5.3.0+opengl+webkit.log
 
 
 sudo can be replaced by 'su - -c "command args"'
