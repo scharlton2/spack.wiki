@@ -54,7 +54,7 @@ Build qt 5.5.1 (by hand)
 Install qt 5.5.1
 
     $ spack install --only dependencies qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt-deps@5.5.1%gcc@5.3.0+opengl+webkit.log
-
+    $ spack load python-2.7.14-gcc-5.3.0-vxl3zqy
     $ spack install --keep-stage qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt@5.5.1%gcc@5.3.0+opengl+webkit.log
 
 
