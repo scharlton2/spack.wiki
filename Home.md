@@ -57,6 +57,16 @@ Install qt 5.5.1
     $ spack load python@2.7.14%gcc@5.3.0
     $ spack install --keep-stage qt @5.5.1 %gcc@5.3.0 +opengl +webkit |& tee qt@5.5.1%gcc@5.3.0+opengl+webkit.log
 
+Download required prerequisites
+
+    $ cat specs.txt
+    libxcb%gcc@5.3.0
+    libxdmcp%gcc@5.3.0
+    qt@5.5.1%gcc@5.3.0+opengl+webkit
+    xcb-util-image%gcc@5.3.0
+    xcb-util-keysyms%gcc@5.3.0
+    xcb-util-wm%gcc@5.3.0
+    $ spack mirror create --file specs.txt
 
 sudo can be replaced by 'su - -c "command args"'
 
