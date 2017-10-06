@@ -74,3 +74,16 @@ helpful commands:
 
     # list files installed by 'yum install libicu-devel'
     $ repoquery -q -l --plugins libicu-devel 
+
+    # display spec and location of installed packages
+    $ spack find -p -v qt
+
+    # display spec along with dependencies
+    $ spack find -d -v qt
+
+    # display hash of currently checked out version
+    $ cd /cxfs/projects/spack/
+    $ git rev-parse HEAD
+    c3d0911cf65fd9dfa3d816e92022d3680f5afb68
+
+
